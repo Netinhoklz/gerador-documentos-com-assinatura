@@ -1,0 +1,8 @@
+pillow>=10.0
+numpy>=1.24
+faker>=24.0
+kagglehub>=0.3
+tqdm>=4.66
+num2words>=0.5.13
+fonttools>=4.0        # valida glifos das fontes (deteccao CJK robusta em Linux/Colab)
+flask>=2.0            # apenas para o visualizador (visualizador.py)

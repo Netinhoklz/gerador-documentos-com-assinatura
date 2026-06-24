@@ -1,0 +1,31 @@
+# Credenciais e notebook com chave embutida (NUNCA commitar)
+kaggle*.json
+colab_gerar_e_subir_kaggle.ipynb
+
+# Pastas de assinaturas-fonte (dados de entrada, grandes / baixados)
+Dataset_Signature_Final/
+sample_Signature/
+sign_data/
+custom/
+extract/
+
+# Artefatos de runtime / dados gerados
+gen_worker.py
+dataset_yolo_assinaturas/
+dataset_smoke/
+dataset_*/
+meu_dataset/
+*_overlay_*/
+auto_submit_output/
+auto_submit.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+kaggle_cover.png
+
+# Configuração local do Claude / editor
+.claude/
+.vscode/
+.idea/
